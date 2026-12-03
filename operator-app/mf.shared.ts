@@ -1,0 +1,17 @@
+export const SHARED_DEPENDENCIES = {
+  react: { singleton: true, requiredVersion: '^19.0.0' },
+  'react-dom': { singleton: true, requiredVersion: '^19.0.0' },
+  'react-router-dom': { singleton: true, requiredVersion: '^7.0.0' },
+  '@chakra-ui/react': { singleton: true, requiredVersion: '^3.0.0' },
+  '@emotion/react': { singleton: true, requiredVersion: '^11.0.0' },
+  '@plainsightai/bbox': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/provider': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/theme': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/i18n': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/layout': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/atoms': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/molecules': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/organisms': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/templates': { singleton: true, requiredVersion: '^2.0.0' },
+  '@plainsightai/bbox/icons': { singleton: true, requiredVersion: '^2.0.0' },
+};
